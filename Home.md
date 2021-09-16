@@ -1,1 +1,1 @@
-Welcome to the new wiki!
+Pagina WIKI!
