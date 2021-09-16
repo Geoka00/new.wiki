@@ -2,4 +2,8 @@ Trattoria della Nona - restaurant cu stil italian. De asemenea este parte din re
 
 ![](https://cdn.storyboardthat.com/site-images/content-snippet-images/biz/wireframes-vs-mockups.png)
 
-Resurse folosite: 
+Resurse folosite:
+- 1 Manager Proiect;
+- 2 Designeri WEB;
+- 4 Developeri Cod;
+- Creat pe HMTL, CSS, JS.
