@@ -2,8 +2,15 @@ Trattoria della Nona - restaurant cu stil italian. De asemenea este parte din re
 
 ![](https://cdn.storyboardthat.com/site-images/content-snippet-images/biz/wireframes-vs-mockups.png)
 
-Resurse folosite:
+Echipa a fost creata din:
 - 1 Manager Proiect;
 - 2 Designeri WEB;
-- 4 Developeri Cod;
-- Creat pe HMTL, CSS, JS.
+- 4 Developeri Cod.
+
+Limbaje de programare folosite:
+- HTML;
+- CSS;
+- JavaScript.
+
+Framework-uri/biblioteci folosite:
+- React.
