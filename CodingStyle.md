@@ -1,0 +1,5 @@
+Stilul de programare, cunoscut și sub numele de stil de cod, este un set de reguli sau linii directoare utilizate la scrierea codului sursă pentru un program de computer. Se susține adesea că urmarea unui anumit stil de programare îi va ajuta pe programatori să citească și să înțeleagă codul sursă conform stilului și să evite introducerea erorilor.
+
+O lucrare clasică pe această temă a fost Elementele stilului de programare, scrisă în anii 1970 și ilustrată cu exemple din limbajele Fortran și PL / I predominante la acea vreme.
+
+Stilul de programare utilizat într-un anumit program poate fi derivat din convențiile de codare ale unei companii sau alte organizații de calcul, precum și din preferințele autorului codului. Stilurile de programare sunt deseori concepute pentru un anumit limbaj de programare (sau o familie de limbaje): stilul considerat bun în codul sursă C poate să nu fie adecvat pentru codul sursă BASIC etc. Cu toate acestea, unele reguli sunt aplicate în mod obișnuit pentru multe limbi.
